@@ -1,9 +1,9 @@
 cask "dev-cleaner" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.1"
-  sha256 arm:   "e22b4ba546e438fe3bbc4786cbc7f925237b04e57b671833ca29126eb75cd95b",
-         intel: "7098358e2cbbe5247c321cda0f490b55288112a12497876cd44a06554bd81437"
+  version "0.7.3"
+  sha256 arm:   "284efdd181ebb4864ac4ef6204536e97b21227094e53fc3bff23cb9266b9dad6",
+         intel: "e9c5df79bb00efaa8d4499823a01118c4e01f4553fcc9f740fff98ec4266e56e"
 
   url "https://github.com/TriptoAfsin/dev-cleaner/releases/download/v#{version}/Dev.Cleaner_#{version}_#{arch}.dmg"
   name "Dev Cleaner"
