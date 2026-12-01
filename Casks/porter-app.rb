@@ -1,9 +1,9 @@
 cask "porter-app" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.0"
-  sha256 arm:   "a0fbf25564819b683026a16f29111c5455447746c0f6eb14087402b3606ee88b",
-         intel: "e9089f9d2e8a0eb9ab6d1a7724c0da2451e56cd88743d571c74ea8a5a0108df6"
+  version "0.9.1"
+  sha256 arm:   "0243e4e4120ded55c6fa35cba6703df9c476ef036c3251017d32c9813b6f0c4b",
+         intel: "b6929641238ec4f35984cef2d6c83b125c5a0ccf127f011ced2475b597d6c784"
 
   url "https://github.com/t21dev/porter-app/releases/download/v#{version}/Porter_#{version}_#{arch}.dmg"
   name "Porter"
