@@ -1,9 +1,9 @@
 cask "turbo-reader" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.35.0"
-  sha256 arm:   "3023fc5ba1d4158374194fdfec578ba5b3555d535e728e74ce305e63f5c1a0e1",
-         intel: "b5f2792d2313e26404f25ba0c9a3461a01fae3320d19e2813a0222ccd92bb6d7"
+  version "0.36.0"
+  sha256 arm:   "75bacd5a59db6cd0318e017bfcbd0f811b25e21958b8289b68603d586cae1135",
+         intel: "fb213d157ee0805b8f8e805c3f3bede9552794244f9358231597234f6c62f04c"
 
   url "https://github.com/t21dev/turbo-reader/releases/download/v#{version}/Turbo.Reader_#{version}_#{arch}.dmg"
   name "Turbo Reader"
