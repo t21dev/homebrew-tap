@@ -1,9 +1,9 @@
 cask "kitab" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.14.0"
-  sha256 arm:   "b3aab866b94bdebd85838b252dc2fbdbabd6b4480ff03099bc27d908a120d475",
-         intel: "43a205e9fc6bde23906c80903c3fde14209a0ea8effcd50c8c870d11e10a8d1f"
+  version "1.15.0"
+  sha256 arm:   "d84f03f795669f82d42127c9e4d54a3e0afcb054f29808e1e2b352c9f3fc8670",
+         intel: "6ab9c410d006ae4b555c23f65dc70a99867f039e52ab68a66a3e5954e826bd6d"
 
   url "https://github.com/t21dev/kitab/releases/download/v#{version}/Kitab_#{version}_#{arch}.dmg"
   name "Kitab Reader"
